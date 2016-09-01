@@ -1,0 +1,3 @@
+Welcome to the my-first-plan wiki!
+emm...
+yeah~The first pages is not good,but i will more hard to do it~SO just try!
